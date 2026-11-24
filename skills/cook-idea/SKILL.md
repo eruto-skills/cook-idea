@@ -1,6 +1,6 @@
 ---
 name: cook-idea
-description: "料理ナレッジVault（cooking/）の laws から新作料理を発想し、自己批判と機序検証まで回す。laws を category 横断で組み合わせ、制約を与えて多案生成し、各案を法則の conditions/evidence と突き合わせて絞り、ideas/ に書き出す。Trigger on: 「新しい料理を考えて」「lawから発想」「cook-idea」「料理の新作」。取り込み（動画→dish）は対象外——それは cooking/CLAUDE.md の取り込みパイプライン。"
+description: "料理ナレッジVault（cooking/）の laws から新作料理を発想し、自己批判と機序検証まで回す。laws を category 横断で組み合わせ、制約を与えて多案生成し、各案を法則の conditions/evidence と突き合わせて絞り、ideas/ に書き出す。Trigger on: 「新しい料理を考えて」「lawから発想」「cook-idea」「料理の新作」。取り込み（動画→dish）は対象外（cooking/CLAUDE.md の取り込みパイプラインが担当）。"
 user-invocable: true
 allowed-tools: Read, Write, Edit, Grep, Glob, WebSearch, Bash, Task
 argument-hint: "[制約: 食材/シーン/調理法]（省略可）"
@@ -50,7 +50,7 @@ Claude Codeの Read / Bash / WebSearch は、Codexで提供されているファ
 
 ```markdown
 ## 適用した法則
-- [[法則名]] … どう効かせたか
+- [[法則名]] … どう活かしたか
 
 ## 自己批判（conditions / evidence との突き合わせ）
 - **法則名**（evidence: …）: conditions/落とし穴に照らした点検結果と、設計への反映
@@ -61,9 +61,9 @@ Claude Codeの Read / Bash / WebSearch は、Codexで提供されているファ
 
 ## 良い発想のコツ
 
-- **category を散らす**より深掘りが効く題材もある。単調なら散らし、狙いが明確なら同カテゴリで攻める。
+- **category を散らす**より深掘りが有効な題材もある。単調なら散らし、狙いが明確なら同カテゴリで掘り下げる。
 - 検証で"条件つき/落とし穴"の付いた law（例: 酸は振り切る、急冷はアルミ、香りは後入れだがスパイスは先入れ）は、**その条件ごと使うと失敗を先回りで避けられる**。
-- 反証された機序（例: うま味調味料で乳化）を発想の根拠にしない。料理が"効く"事実と"なぜ効く"を分ける。
+- 反証された機序（例: うま味調味料で乳化）を発想の根拠にしない。料理がうまくいく事実と、その理由（機序）を分けて考える。
 
 ## Project Integration / Dependencies
 
